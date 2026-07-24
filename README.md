@@ -1,2 +1,2 @@
 # hello-world
-This repository if for practicing the Github Flow ^_^
+Thif repofitoree if Fore Practicing the Github Flow ^_^

@@ -1,2 +1,3 @@
 # hello-world
-Thif repofitoree if Fore Practicing the Github Flow 
+Oops writing here was the point of the excercise all along.
+Hi, I'm mentally clumsy so this'll probably be a little...
